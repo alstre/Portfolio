@@ -73,6 +73,23 @@
   .edu li { margin:0; padding-left:16px; position:relative; font-size:.93rem; }
   .edu li::before { content:""; position:absolute; left:0; top:.6em; width:7px; height:7px; border-radius:50%; background:var(--accent); }
 
+  /* AI prototyping steps */
+  .steps { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; position:relative; }
+  .step { position:relative; }
+  .step .dot { width:46px; height:46px; border-radius:50%; background:var(--accent); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; position:relative; z-index:1; }
+  .steps::before { content:""; position:absolute; top:23px; left:23px; right:23px; height:2px; background:var(--accent); opacity:.35; }
+  .step h3 { margin:14px 0 2px; font-size:1rem; }
+  .step .sub { font-size:.8rem; font-weight:700; color:var(--accent); margin:0 0 6px; }
+  .step p { margin:0; font-size:.9rem; color:var(--muted); }
+  .proof { margin-top:26px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; font-size:.93rem; }
+  /* Reading */
+  .reading { display:grid; grid-template-columns:1fr 1.3fr; gap:40px; align-items:start; }
+  .books { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .book { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:16px; }
+  .book b { display:block; font-size:.95rem; } .book span { font-size:.85rem; color:var(--muted); }
+  .ph { color:#9a6b00; }
+  @media (max-width:960px){ .steps{grid-template-columns:1fr; gap:22px;} .steps::before{top:23px; bottom:23px; left:22px; right:auto; width:2px; height:auto;} .step{display:grid; grid-template-columns:46px 1fr; column-gap:16px;} .step .dot{grid-row:span 3;} .step h3{margin-top:0;} .reading{grid-template-columns:1fr; gap:20px;} }
+  @media (max-width:720px){ .books{grid-template-columns:1fr;} }
   /* Contact band */
   .contact-band { background:var(--dark); color:#e9edf2; padding:64px 0; }
   .contact-band .wrap { display:grid; grid-template-columns:1.2fr 1fr; gap:40px; align-items:center; }
@@ -113,7 +130,7 @@
   <nav>
     <a href="#impact">Impact</a>
     <a href="#case-studies">Case studies</a>
-    <a href="#capabilities">Capabilities</a>
+    <a href="#ai-prototyping">AI prototyping</a>
     <a href="#experience">Experience</a>
     <a class="btn" href="#contact">Contact</a>
   </nav>
@@ -245,6 +262,19 @@
 </article>
 </div></section>
 
+<section class="band" id="ai-prototyping"><div class="wrap">
+  <h2>My approach to AI prototyping</h2>
+  <p class="intro">Test the idea before committing engineering. Five steps, each one ending with a decision.</p>
+  <div class="steps">
+    <div class="step"><div class="dot">1</div><h3>Frame</h3><p class="sub">Write the hypothesis</p><p>Start from a hypothesis worth testing, plus the result that would prove it wrong.</p></div>
+    <div class="step"><div class="dot">2</div><h3>Prototype</h3><p class="sub">Days, not weeks</p><p>Build a working prototype with AI tools such as Lovable and Claude Code before any engineering time is spent.</p></div>
+    <div class="step"><div class="dot">3</div><h3>Test</h3><p class="sub">With real users</p><p>Put it in front of users through interviews and observed sign-ups, and watch where it breaks.</p></div>
+    <div class="step"><div class="dot">4</div><h3>Measure</h3><p class="sub">Quality, not just speed</p><p>Track AI output quality and relevance, with human-in-the-loop review where accuracy matters.</p></div>
+    <div class="step"><div class="dot">5</div><h3>Decide</h3><p class="sub">Cut, build or stop</p><p>Cut scope to what matters 80/20, then hand engineering a clear PRD or drop the idea.</p></div>
+  </div>
+  <div class="proof"><span class="lbl">In practice</span>Idea-to-concept time cut from weeks to days at Mantis Analytics, where 2 of 5 product-market-fit hypotheses were validated. MVP scope cut 60% at Breba, and an agentic workflow shipped with AI output quality metrics.</div>
+</div></section>
+
 <section class="band" id="capabilities"><div class="wrap">
   <h2>Capabilities</h2>
   <p class="intro">Where I'm strongest.</p>
@@ -270,6 +300,18 @@
     <li>Reforge: Mastering Product Management, Monetization + Pricing, Growth Series (2023)</li>
     <li>Maven: AI Product Management (2026)</li>
   </ul>
+</div></section>
+<section class="band" id="reading"><div class="wrap reading">
+  <div>
+    <h2>Beyond work: always reading</h2>
+    <p class="intro" style="margin-bottom:16px">I'm an avid reader and love learning constantly, especially about leadership, decision-making and self-awareness. I organized a leadership book club focused on self-awareness.</p>
+    <a class="btn ghost" href="#" target="_blank" rel="noopener"><span class="ph">[PLACEHOLDER: Goodreads link]</span> My reviews on Goodreads</a>
+  </div>
+  <div class="books">
+    <div class="book"><b>Range</b><span>David Epstein</span></div>
+    <div class="book"><b>Superforecasting</b><span>Philip E. Tetlock &amp; Dan Gardner</span></div>
+    <div class="book"><b class="ph">[PLACEHOLDER: a Gabor Maté title]</b><span>Gabor Maté</span></div>
+  </div>
 </div></section>
 </main>
 
