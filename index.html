@@ -31,6 +31,15 @@
   ul { margin:6px 0 0; padding-left:20px; } li { margin:4px 0; }
   .sub { font-weight:600; font-size:.95rem; margin:10px 0 0; }
   .placeholder { border:1px dashed #b9bfcc; border-radius:10px; padding:14px 16px; color:var(--muted); background:#fff; font-size:.93rem; }
+  .case { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px 20px 16px; margin-bottom:18px; }
+  .case h3 { font-size:1.1rem; margin:0; line-height:1.3; }
+  .case p { margin:10px 0 0; }
+  .lbl { display:block; font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin-bottom:2px; }
+  p.lbl { margin:14px 0 0; }
+  .results { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:14px; border-top:1px solid var(--line); }
+  .results span { background:#eef2fc; border-radius:8px; padding:6px 10px; font-size:.88rem; }
+  .brief { margin:4px 0 0; font-size:.95rem; }
+  @media (max-width:480px){ .case{padding:16px 15px 14px;} }
   footer { margin-top:36px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
   @media (max-width:480px){ main{padding-top:32px;} h1{font-size:1.75rem;} }
 </style>
@@ -77,76 +86,102 @@
 </section>
 
 <section>
-  <h2>Experience</h2>
+  <h2>Case studies</h2>
 
-  <div class="role">
-    <h3>Product Lead · Independent Consulting</h3>
-    <div class="meta">Remote · 2022 – now</div>
-    <p class="sub">Mantis Analytics: AI geopolitical platform</p>
+  <article class="case">
+    <div class="case-head"><h3>NYC Ferry: turning traditional boats into a smart ferry system</h3>
+    <div class="meta">Technical Project Manager → Product Ownership · New York · 2017 – 2019</div></div>
+    <p><span class="lbl">Challenge</span>Make New York's ferry expansion, backed by $300M in city capital, a tech-enabled public transit service, starting from an undefined MVP with a fixed launch date.</p>
+    <p><span class="lbl">My role</span>Defined the MVP and designed the event-driven platform (hardware, software and connectivity) where routes, schedules and payments flowed in real time. Owned the integration layer.</p>
+    <p class="lbl">What I did</p>
     <ul>
-      <li>Designed and ran pilots validating supply chain as a niche; validated 2 of 5 product-market fit hypotheses.</li>
-      <li>Raised client conversion 37% by redesigning onboarding: wrote the PRD, ran user interviews and sign-up observations, selected the onboarding tool.</li>
-      <li>Partnered with data engineers on AI-driven incident classification, raising alert relevance 12% (supplier risk scoring, incident geomapping).</li>
-      <li>Built AI prototypes in Lovable and Claude Code, cutting idea-to-concept time from weeks to days.</li>
+      <li>Launched mobile ticketing and the real-time platform on deadline, 6 months after joining, integrating ~20 vendors under DOT and Coast Guard safety requirements.</li>
+      <li>Replaced manual, siloed processes across eight businesses with real-time webhook sync into Salesforce for customer records and scheduled syncs for everything else, merging duplicates. Connected HR and payment systems.</li>
+      <li>Replaced next-day manual ridership counts with real-time capture on crew iPads, mapped to schedule and boat location.</li>
+      <li>Ended a weeks-long vendor dispute over ticket validation failures with a no-blame joint testing plan; found the connectivity root cause on day two.</li>
+      <li>Built an automated post-ride survey to define rider personas and route-level pain points; launched sponsorships and onboard cafes.</li>
     </ul>
-    <p class="sub">Breba: AI website builder</p>
-    <ul>
-      <li>Led customer discovery (20+ interviews) and shaped a product that turns prompts into a spec-driven site with inline editing.</li>
-      <li>Cut MVP scope 60% with 80/20 prioritization; improved conversion 7% through pricing transparency and simplicity.</li>
-      <li>Shipped an agentic site-generation workflow with AI output quality metrics, reducing time-to-launch for early users by 80%+.</li>
-    </ul>
-  </div>
+    <div class="results">
+      <span><b>4M</b> riders in year one, 33% above projection; the city doubled the fleet</span>
+      <span><b>+37%</b> data accuracy</span>
+      <span><b>+12%</b> ridership</span>
+      <span><b>+20</b> NPS points</span>
+      <span><b>+7%</b> revenue</span>
+    </div>
+  </article>
 
-  <div class="role">
-    <h3>Product Manager · Pegasystems</h3>
-    <div class="meta">Cambridge, MA · 2021 – 2022 · Workflow automation platform (NASDAQ: PEGA)</div>
+  <article class="case">
+    <div class="case-head"><h3>Pegasystems: one source of truth for the MyPega hub</h3>
+    <div class="meta">Product Manager · Cambridge, MA · 2021 – 2022</div></div>
+    <p><span class="lbl">Challenge</span>MyPega, the central hub for clients, partners and ISVs of a workflow automation platform (NASDAQ: PEGA) used by Verizon, AmEx and Booking.com, ran on scattered, contradictory data, and it had to move from on-premises to the cloud without downtime.</p>
+    <p><span class="lbl">My role</span>Co-owned the MyPega roadmap and backlog.</p>
+    <p class="lbl">What I did</p>
     <ul>
-      <li>Co-owned the MyPega roadmap for the central hub used by clients, partners, and ISVs; replaced scattered data with a single source of truth and role-personalized views.</li>
-      <li>Aligned 5+ teams and 12+ stakeholders: engagement +25%, partner satisfaction +13%, platform adoption 2.5x.</li>
-      <li>Led a zero-downtime on-prem-to-cloud migration for 25 stakeholder groups, with two-way data sync for shared databases: 50% faster performance, 99.9% uptime.</li>
+      <li>Interviewed customers and stakeholders to set direction, then aligned 5+ teams and 12+ stakeholders.</li>
+      <li>Replaced scattered data with a single source of truth and a personalized view with actionable data points for each user role.</li>
+      <li>Led a zero-downtime cloud migration for 25 stakeholder groups: identified the microservices blocking the move, then prioritized and built two-way data sync for shared databases.</li>
     </ul>
-  </div>
+    <div class="results">
+      <span><b>2.5x</b> platform adoption</span>
+      <span><b>+25%</b> engagement</span>
+      <span><b>+13%</b> partner satisfaction</span>
+      <span><b>99.9%</b> uptime, 50% faster performance</span>
+    </div>
+  </article>
 
-  <div class="role">
-    <h3>Technical Project Manager → Product Ownership · NYC Ferry</h3>
-    <div class="meta">New York, NY · 2017 – 2019 · Smart ferry expansion backed by $300M in city capital</div>
+  <article class="case">
+    <div class="case-head"><h3>Mantis Analytics: finding a niche for an AI geopolitical platform</h3>
+    <div class="meta">Product Lead, Independent Consulting · Remote · 2022 – now</div></div>
+    <p><span class="lbl">Challenge</span>Validate where an AI geopolitical platform fits, and turn interest into paying clients.</p>
+    <p class="lbl">What I did</p>
     <ul>
-      <li>Defined the MVP and launched mobile ticketing and a real-time platform on deadline, integrating ~20 vendors under DOT and Coast Guard requirements. 4M riders in year one, 33% above projection; the city doubled the fleet.</li>
-      <li>Owned the integration layer: synced Salesforce across 8 businesses, raising data accuracy 37%; connected HR and payment systems for 98% hours-report accuracy.</li>
-      <li>Replaced next-day manual ridership counts with a real-time solution, increasing ridership 12%.</li>
-      <li>Built an automated post-ride survey to define personas; launched sponsorships and onboard cafes (+7% revenue); raised NPS by 20 points.</li>
+      <li>Designed and ran pilots validating supply chain as a niche: supplier disruptions, delays and tariff-driven cost changes.</li>
+      <li>Redesigned onboarding: wrote the PRD, ran user interviews and sign-up observations, and selected the onboarding tool on cost, time to launch and functionality.</li>
+      <li>Partnered with data engineers on AI-driven incident classification, including supplier risk scoring and geomapping of incidents.</li>
+      <li>Built AI prototypes in Lovable and Claude Code to test hypotheses before committing engineering.</li>
     </ul>
-  </div>
+    <div class="results">
+      <span><b>+37%</b> client conversion</span>
+      <span><b>+12%</b> alert relevance</span>
+      <span><b>2 of 5</b> product-market-fit hypotheses validated</span>
+      <span>Idea-to-concept time cut from <b>weeks to days</b></span>
+    </div>
+  </article>
 
-  <div class="role">
-    <h3>Project Manager · Deutsche Bank</h3>
-    <div class="meta">New York, NY · 2014 – 2016</div>
+  <article class="case">
+    <div class="case-head"><h3>Breba: shipping an AI website builder's MVP</h3>
+    <div class="meta">Product Lead, Independent Consulting · Remote · 2022 – now</div></div>
+    <p><span class="lbl">Challenge</span>Shape a product that turns prompts into a spec-driven website with inline editing, and get it live fast enough to test the hypothesis.</p>
+    <p class="lbl">What I did</p>
     <ul>
-      <li>Structured delivery for a 40-person team across 5 locations on payments, transactions, and trading platforms; on-time releases at 95% utilization.</li>
-      <li>Standardized vendor onboarding across 3 vendors (over $3M in spend), cutting onboarding from 1 week to 1 day.</li>
+      <li>Led customer discovery with 20+ interviews.</li>
+      <li>Cut MVP scope by 60% with 80/20 prioritization, and simplified pricing to make it more transparent.</li>
+      <li>Partnered with engineers to ship an agentic site-generation workflow with AI output quality metrics.</li>
     </ul>
-  </div>
-
-  <div class="role">
-    <h3>Project Manager · Microsoft</h3>
-    <div class="meta">Kyiv, Ukraine · 2012 – 2013</div>
-    <ul>
-      <li>Led go-to-market localization for Windows and Office; launched partner enablement and retail activation programs that beat activation KPIs within 6 months.</li>
-    </ul>
-  </div>
-
-  <div class="role">
-    <h3>Product Lead (Volunteer) · Ukrainian Association of WA State</h3>
-    <div class="meta">Seattle, WA · 2023 – 2024</div>
-    <ul>
-      <li>Designed an intake platform with a decision-tree pre-check, cutting document rejection from 50% to 3% and processing time by 20%.</li>
-    </ul>
-  </div>
+    <div class="results">
+      <span><b>80%+</b> shorter time-to-launch for early users</span>
+      <span><b>+7%</b> conversion</span>
+    </div>
+  </article>
 </section>
 
 <section>
-  <h2>Case studies</h2>
-  <div class="placeholder">[PLACEHOLDER: add 1–2 short case studies or project links here, e.g. screenshots, write-ups, or prototype demos. Remove this section if not needed.]</div>
+  <h2>Earlier experience</h2>
+  <div class="role">
+    <h3>Project Manager · Deutsche Bank</h3>
+    <div class="meta">New York, NY · 2014 – 2016</div>
+    <p class="brief">Ran delivery for a 40-person team across 5 locations on payments, transactions and trading platforms (on-time releases at 95% utilization). Cut vendor onboarding from 1 week to 1 day across 3 vendors (over $3M in spend).</p>
+  </div>
+  <div class="role">
+    <h3>Project Manager · Microsoft</h3>
+    <div class="meta">Kyiv, Ukraine · 2012 – 2013</div>
+    <p class="brief">Led go-to-market localization for Windows and Office; partner enablement and retail activation programs beat activation KPIs within 6 months.</p>
+  </div>
+  <div class="role">
+    <h3>Product Lead (Volunteer) · Ukrainian Association of WA State</h3>
+    <div class="meta">Seattle, WA · 2023 – 2024</div>
+    <p class="brief">Designed an intake platform with a decision-tree pre-check: document rejections fell from 50% to 3% and processing time dropped 20%.</p>
+  </div>
 </section>
 
 <section>
