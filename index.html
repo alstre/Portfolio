@@ -81,7 +81,10 @@
   .step h3 { margin:14px 0 2px; font-size:1rem; }
   .step .sub { font-size:.8rem; font-weight:700; color:var(--accent); margin:0 0 6px; }
   .step p { margin:0; font-size:.9rem; color:var(--muted); }
-  .proof { margin-top:26px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; font-size:.93rem; }
+  .flow { display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-top:30px; font-weight:700; font-size:.92rem; }
+  .flow span { background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:7px 14px; }
+  .flow i { font-style:normal; color:var(--muted); }
+  .proof { margin-top:18px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; font-size:.93rem; }
   /* Reading */
   .reading { display:grid; grid-template-columns:1fr 1.3fr; gap:40px; align-items:start; }
   .books { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; }
@@ -265,14 +268,15 @@
 
 <section class="band" id="ai-prototyping"><div class="wrap">
   <h2>My approach to AI prototyping</h2>
-  <p class="intro">Test the idea before committing engineering. Five steps, each one ending with a decision.</p>
+  <p class="intro">Test the idea before committing engineering. I start with a mini-PRD (my best guess), prototype it with AI, and write the full PRD only once users have shown me what's true.</p>
   <div class="steps">
-    <div class="step"><div class="dot">1</div><h3>Frame</h3><p class="sub">Write the hypothesis</p><p>Start from a hypothesis worth testing, plus the result that would prove it wrong.</p></div>
-    <div class="step"><div class="dot">2</div><h3>Prototype</h3><p class="sub">Days, not weeks</p><p>Build a working prototype with AI tools such as Lovable and Claude Code before any engineering time is spent.</p></div>
+    <div class="step"><div class="dot">1</div><h3>Frame</h3><p class="sub">Write a mini-PRD</p><p>One page: the user, the problem, 3–5 core flows, what's out of scope, and the one question the prototype must answer.</p></div>
+    <div class="step"><div class="dot">2</div><h3>Prototype</h3><p class="sub">Days, not weeks</p><p>Feed the mini-PRD to AI tools: Lovable for flows, Claude Code for real logic and data. Build in thin slices with realistic sample data.</p></div>
     <div class="step"><div class="dot">3</div><h3>Test</h3><p class="sub">With real users</p><p>Put it in front of users through interviews and observed sign-ups, and watch where it breaks.</p></div>
-    <div class="step"><div class="dot">4</div><h3>Measure</h3><p class="sub">Quality, not just speed</p><p>Track AI output quality and relevance, with human-in-the-loop review where accuracy matters.</p></div>
-    <div class="step"><div class="dot">5</div><h3>Decide</h3><p class="sub">Cut, build or stop</p><p>Cut scope to what matters 80/20, then hand engineering a clear PRD or drop the idea.</p></div>
+    <div class="step"><div class="dot">4</div><h3>Measure</h3><p class="sub">Quality, not just a demo</p><p>Score AI output quality and relevance on realistic inputs, with human-in-the-loop review where accuracy matters.</p></div>
+    <div class="step"><div class="dot">5</div><h3>Decide</h3><p class="sub">Full PRD, or stop</p><p>Cut scope 80/20 and turn what was proven into a full PRD for engineering, or drop the idea.</p></div>
   </div>
+  <div class="flow"><span>Mini-PRD</span><i>→</i><span>AI prototype</span><i>→</i><span>Evidence from users</span><i>→</i><span>Full PRD</span></div>
   <div class="proof"><span class="lbl">In practice</span>Idea-to-concept time cut from weeks to days at Mantis Analytics, where 2 of 5 product-market-fit hypotheses were validated. MVP scope cut 60% at Breba, and an agentic workflow shipped with AI output quality metrics.</div>
 </div></section>
 
