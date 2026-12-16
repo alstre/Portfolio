@@ -84,7 +84,7 @@
   .proof { margin-top:26px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; font-size:.93rem; }
   /* Reading */
   .reading { display:grid; grid-template-columns:1fr 1.3fr; gap:40px; align-items:start; }
-  .books { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+  .books { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; }
   .book em { display:block; font-style:normal; font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin-bottom:2px; }
   .book { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:16px; }
   .book b { display:block; font-size:.95rem; } .book span { font-size:.85rem; color:var(--muted); }
@@ -312,6 +312,9 @@
   <div class="books">
     <div class="book"><b>Range</b><span>David Epstein</span></div>
     <div class="book"><b>Superforecasting</b><span>Philip E. Tetlock &amp; Dan Gardner</span></div>
+    <div class="book"><b>Intentional</b><span>Chris Bailey</span></div>
+    <div class="book"><b>Supercommunicators</b><span>Charles Duhigg</span></div>
+    <div class="book"><b>Negotiating the Nonnegotiable</b><span>Daniel Shapiro</span></div>
     <div class="book now"><em>Now reading</em><b>The Power of Pull</b><span>Rob Snyder</span></div>
     <div class="book now"><em>Now reading</em><b>Robot-Proof</b><span>Vivienne Ming</span></div>
   </div>
