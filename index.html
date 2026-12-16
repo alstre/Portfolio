@@ -86,10 +86,12 @@
   .flow i { font-style:normal; color:var(--muted); }
   .proof { margin-top:18px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 22px; font-size:.93rem; }
   /* Reading */
-  .reading { display:grid; grid-template-columns:1fr 1.3fr; gap:40px; align-items:start; }
-  .books { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; }
+  .reading { display:grid; grid-template-columns:1fr 1.8fr; gap:40px; align-items:start; }
+  .books { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
   .book em { display:block; font-style:normal; font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin-bottom:2px; }
-  .book { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:16px; }
+  .book { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; display:flex; gap:14px; align-items:center; }
+  .book img, .cover-tile { width:72px; height:108px; object-fit:cover; border-radius:4px; box-shadow:0 3px 10px rgba(0,0,0,.18); flex:none; background:var(--accent-soft); }
+  .cover-tile { background:linear-gradient(160deg,var(--accent),#1f2a37); color:#fff; font-size:.68rem; font-weight:700; line-height:1.2; padding:8px; display:flex; align-items:flex-end; }
   .book b { display:block; font-size:.95rem; } .book span { font-size:.85rem; color:var(--muted); }
   .ph { color:#9a6b00; }
   @media (max-width:960px){ .steps{grid-template-columns:1fr; gap:22px;} .steps::before{top:23px; bottom:23px; left:22px; right:auto; width:2px; height:auto;} .step{display:grid; grid-template-columns:46px 1fr; column-gap:16px;} .step .dot{grid-row:span 3;} .step h3{margin-top:0;} .reading{grid-template-columns:1fr; gap:20px;} }
@@ -314,13 +316,13 @@
     <a class="btn ghost" href="https://www.goodreads.com/user/show/124461853-alla-khasbulatov" target="_blank" rel="noopener">Read my reviews on Goodreads</a>
   </div>
   <div class="books">
-    <div class="book"><b>Range</b><span>David Epstein</span></div>
-    <div class="book"><b>Superforecasting</b><span>Philip E. Tetlock &amp; Dan Gardner</span></div>
-    <div class="book"><b>Intentional</b><span>Chris Bailey</span></div>
-    <div class="book"><b>Supercommunicators</b><span>Charles Duhigg</span></div>
-    <div class="book"><b>Negotiating the Nonnegotiable</b><span>Daniel Shapiro</span></div>
-    <div class="book now"><em>Now reading</em><b>The Power of Pull</b><span>Rob Snyder</span></div>
-    <div class="book now"><em>Now reading</em><b>Robot-Proof</b><span>Vivienne Ming</span></div>
+    <div class="book"><img src="https://covers.openlibrary.org/b/id/10101241-M.jpg" alt="Cover of Range" loading="lazy" width="72" height="108"><div><b>Range</b><span>David Epstein</span></div></div>
+    <div class="book"><img src="https://covers.openlibrary.org/b/id/9142114-M.jpg" alt="Cover of Superforecasting" loading="lazy" width="72" height="108"><div><b>Superforecasting</b><span>Philip E. Tetlock &amp; Dan Gardner</span></div></div>
+    <div class="book"><div class="cover-tile">Intentional</div><div><b>Intentional</b><span>Chris Bailey</span></div></div>
+    <div class="book"><img src="https://covers.openlibrary.org/b/id/14591638-M.jpg" alt="Cover of Supercommunicators" loading="lazy" width="72" height="108"><div><b>Supercommunicators</b><span>Charles Duhigg</span></div></div>
+    <div class="book"><img src="https://covers.openlibrary.org/b/id/8844977-M.jpg" alt="Cover of Negotiating the Nonnegotiable" loading="lazy" width="72" height="108"><div><b>Negotiating the Nonnegotiable</b><span>Daniel Shapiro</span></div></div>
+    <div class="book"><img src="https://covers.openlibrary.org/b/id/15222710-M.jpg" alt="Cover of The Power of Pull" loading="lazy" width="72" height="108"><div><em>Now reading</em><b>The Power of Pull</b><span>Rob Snyder</span></div></div>
+    <div class="book"><div class="cover-tile">Robot-Proof</div><div><em>Now reading</em><b>Robot-Proof</b><span>Vivienne Ming</span></div></div>
   </div>
 </div></section>
 </main>
